@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>yanagram</title>
+  </head>
+  <body>
+    <main>
+      <h1>yanagram</h1>
+
+      <form id="form" autocomplete="off">
+        <input
+          id="letters"
+          type="text"
+          placeholder="enter some letters"
+          aria-label="Letters"
+          autocapitalize="off"
+          spellcheck="false"
+          required
+        />
+        <button id="go" type="submit">yanagram it!</button>
+      </form>
+
+      <p id="status" role="status"></p>
+      <ul id="results"></ul>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
